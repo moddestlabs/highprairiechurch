@@ -2,16 +2,20 @@
 import Layout from '../layouts/Layout.astro';
 import SeasonalSpotlight from '../components/SeasonalSpotlight.astro';
 import FallingLeaves from '../components/FallingLeaves.astro';
+import FallingSnow from '../components/FallingSnow.astro';
+import NewYearsFireworks from '../components/NewYearsFireworks.astro';
 import latestVideo from '../data/latest-video.json';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <Layout title="High Prairie Church – A Family">
 
-  <!-- Seasonal 10-Second Welcome Leaves (Homepage Only, Autumn only) -->
+  <!-- Seasonal 10-Second Welcome Animations (Homepage Only) -->
   <FallingLeaves />
+  <FallingSnow />
+  <NewYearsFireworks />
 
-  <!-- Desktop Hero Layout Wrapper (Scoped to Welcome + Pastor Vern) -->
+  <!-- Desktop Hero Layout Wrapper (Scoped to Welcome + Pastor Bobby Magee) -->
   <div class="hero-layout-wrapper">
 
     <!-- Left / Center Main Content Stream for Hero -->
@@ -38,19 +42,18 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         </svg>
       </div>
 
-      <!-- Section 2: Pastor Vern Welcome -->
+      <!-- Section 2: Pastor Bobby Magee Welcome -->
       <section class="pastor-welcome-section">
         <div class="pastor-content-container">
           <div class="pastor-img-col">
-            <img src={`${base}/images/Pastor_Vern.jpg`} alt="Pastor Vernon Welkner" class="pastor-img" />
+            <img src={`${base}/images/Pastor_Bobby_Magee.jpg`} alt="Pastor Bobby Magee" class="pastor-img" />
           </div>
           <div class="pastor-text-col">
             <h2 class="pastor-tagline-1">Bible-Based,</h2>
             <h2 class="pastor-tagline-2">Christ-Focused</h2>
             <div class="pastor-body">
-              <p>Welcome to High Prairie Church! We're a non-denominational, Bible-based church. Everyone is welcome here, whether you're just coming to visit or you are looking for a church family. We offer a variety of adult, teen, and children's groups, activities, and classes. Our services offer a mix of traditional and contemporary music and a nursery is provided during services.</p>
-              <p>We hope to see you soon!</p>
-              <p class="pastor-signature">- Pastor Vernon Welkner</p>
+              <p>Here at High Prairie Church, we are blessed with a rich history of serving the Lord that began in 1861. We have a legacy of proclaiming God's Word and supporting through missions the advancement of the gospel throughout the world. In attending and being among our church family, it doesn't take long to realize we are committed to evangelizing the lost, edifying God's people through the exposition of Scripture, and exalting our Savior in worship. This comes from our settled confidence in the inspired and inerrant Word of God. Thus, we have the settled conviction that Scripture is our ultimate authority, establishing what we believe and how we live. So, if you are looking for a church that is committed to studying God’s Word seriously, growing in grace together, reaching our families and community for Christ, and enjoying true Christian fellowship in the body of Christ, you’ve found your home at High Prairie Church and we would love to have you.</p>
+              <p class="pastor-signature">Bobby Magee, Senior Pastor</p>
             </div>
           </div>
         </div>
@@ -111,7 +114,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <!-- Livestream Box -->
         <div class="sidebar-block">
           <h5 class="sidebar-heading"><strong><u>Livestream</u></strong></h5>
-          <p class="sidebar-text">Catch Pastor Vern’s Sunday message on <a href="https://youtube.com/@highprairiechurch" target="_blank" rel="noopener">YouTube</a>.</p>
+          <p class="sidebar-text">Catch Pastor Bobby Magee’s Sunday message on <a href="https://youtube.com/@highprairiechurch" target="_blank" rel="noopener">YouTube</a>.</p>
           <div class="sidebar-video">
             <iframe width="100%" height="110" src={`https://www.youtube.com/embed/${latestVideo.videoId}`} title={latestVideo.title || "YouTube video player"} frameborder="0" allowfullscreen style="border-radius: 6px;"></iframe>
           </div>
@@ -188,7 +191,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
       <!-- Tab 3: Livestream -->
       <div id="tab-livestream" class="tab-pane" style="text-align: center;">
-        <p>Catch Pastor Vern’s Sunday message on YouTube.</p>
+        <p>Catch Pastor Bobby Magee’s Sunday message on YouTube.</p>
         <div class="tab-video-wrap">
           <iframe width="100%" height="200" src={`https://www.youtube.com/embed/${latestVideo.videoId}`} title={latestVideo.title || "YouTube video player"} frameborder="0" allowfullscreen style="border-radius: 10px; max-width: 380px;"></iframe>
         </div>

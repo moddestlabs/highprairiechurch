@@ -1,0 +1,239 @@
+---
+// FallingSnow.astro
+// Subtle 10-second falling snow animation for Advent / Winter through Dec 30 (until New Year's Eve)
+---
+
+<div id="falling-snow-root" aria-hidden="true"></div>
+
+<style>
+  #falling-snow-root {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  :global(.falling-snow-canvas) {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 1;
+    transition: opacity 2s ease-out;
+  }
+</style>
+
+<script>
+  import { isDateInSeason } from '../config/seasons';
+
+  function initFallingSnow() {
+    // 1. Accessibility: Never show if visitor prefers reduced motion
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      return;
+    }
+
+    // 2. Check if Winter/Snow window is active (Nov 29 - Dec 30, until New Year's Eve)
+    const params = new URLSearchParams(window.location.search);
+    const previewParam = params.get('season');
+    const forceSnow = params.has('snow');
+    const otherForced = params.has('leaves') || params.has('fireworks');
+
+    let isSnowActive = false;
+    if (forceSnow || previewParam === 'christmas' || previewParam === 'winter') {
+      isSnowActive = true;
+    } else if (!previewParam && !otherForced) {
+      const now = new Date();
+      isSnowActive = isDateInSeason(
+        now.getMonth() + 1,
+        now.getDate(),
+        { month: 11, day: 29 },
+        { month: 12, day: 30 }
+      );
+    }
+
+    if (!isSnowActive) return;
+
+    // 3. UX Polish: Only run once per browsing session (unless in preview/forced mode)
+    const hasSeen = sessionStorage.getItem('hpc_winter_snow_seen');
+    if (hasSeen && !previewParam && !forceSnow) {
+      return;
+    }
+    sessionStorage.setItem('hpc_winter_snow_seen', 'true');
+
+    // 4. Create and mount high-DPI Canvas
+    const root = document.getElementById('falling-snow-root');
+    if (!root) return;
+
+    const canvas = document.createElement('canvas');
+    canvas.className = 'falling-snow-canvas';
+    root.appendChild(canvas);
+
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+
+    function resize() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      ctx!.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    resize();
+    window.addEventListener('resize', resize);
+
+    // 5. Snowflake particle configuration (delicate, peaceful snowfall)
+    interface Snowflake {
+      x: number;
+      baseX: number;
+      y: number;
+      radius: number;
+      speedY: number;
+      swayRadius: number;
+      swayAngle: number;
+      swaySpeed: number;
+      angle: number;
+      angleSpeed: number;
+      opacity: number;
+      isCrystal: boolean;
+      tint: string;
+    }
+
+    const tints = [
+      '#ffffff',
+      '#f0f6fc',
+      '#dce9f5',
+      '#cfe1f2',
+    ];
+
+    const flakes: Snowflake[] = [];
+    const count = 28;
+
+    for (let i = 0; i < count; i++) {
+      const isCrystal = i < 8; // 8 larger delicate 6-point crystal flakes
+      const baseX = Math.random() * width;
+      flakes.push({
+        x: baseX,
+        baseX,
+        y: -20 - Math.random() * (height * 0.85), // Staggered vertical start
+        radius: isCrystal ? 5.5 + Math.random() * 3.5 : 2 + Math.random() * 3,
+        speedY: isCrystal ? 0.85 + Math.random() * 0.55 : 0.7 + Math.random() * 0.8,
+        swayRadius: 12 + Math.random() * 22,
+        swayAngle: Math.random() * Math.PI * 2,
+        swaySpeed: 0.012 + Math.random() * 0.016,
+        angle: Math.random() * Math.PI * 2,
+        angleSpeed: (Math.random() - 0.5) * 0.015,
+        opacity: isCrystal ? 0.75 + Math.random() * 0.2 : 0.55 + Math.random() * 0.35,
+        isCrystal,
+        tint: tints[i % tints.length],
+      });
+    }
+
+    function drawCrystal(c: CanvasRenderingContext2D, flake: Snowflake) {
+      c.save();
+      c.translate(flake.x, flake.y);
+      c.rotate(flake.angle);
+      c.globalAlpha = flake.opacity;
+      c.strokeStyle = flake.tint;
+      c.lineWidth = 1.25;
+      c.lineCap = 'round';
+      // Subtle slate shadow so white/frost flakes stay legible over light backgrounds
+      c.shadowColor = 'rgba(92, 126, 158, 0.45)';
+      c.shadowBlur = 3;
+
+      const r = flake.radius;
+      for (let arm = 0; arm < 6; arm++) {
+        c.beginPath();
+        c.moveTo(0, 0);
+        c.lineTo(0, -r);
+        // Tiny side branches
+        c.moveTo(0, -r * 0.55);
+        c.lineTo(-r * 0.26, -r * 0.78);
+        c.moveTo(0, -r * 0.55);
+        c.lineTo(r * 0.26, -r * 0.78);
+        c.stroke();
+        c.rotate(Math.PI / 3);
+      }
+
+      c.restore();
+    }
+
+    function drawSoftFlake(c: CanvasRenderingContext2D, flake: Snowflake) {
+      c.save();
+      c.globalAlpha = flake.opacity;
+      c.fillStyle = flake.tint;
+      c.shadowColor = 'rgba(92, 126, 158, 0.4)';
+      c.shadowBlur = 3;
+
+      c.beginPath();
+      c.arc(flake.x, flake.y, flake.radius, 0, Math.PI * 2);
+      c.fill();
+      c.restore();
+    }
+
+    let animationId: number;
+    let isRunning = true;
+
+    function render() {
+      if (!isRunning || !ctx) return;
+
+      ctx.clearRect(0, 0, width, height);
+
+      for (const flake of flakes) {
+        flake.y += flake.speedY;
+        flake.swayAngle += flake.swaySpeed;
+        flake.x = flake.baseX + Math.sin(flake.swayAngle) * flake.swayRadius;
+        flake.angle += flake.angleSpeed;
+
+        // Gently wrap flakes that reach the bottom during the 10-second window
+        if (flake.y - flake.radius > height) {
+          flake.y = -flake.radius * 2;
+          flake.baseX = Math.random() * width;
+        }
+
+        if (flake.isCrystal) {
+          drawCrystal(ctx, flake);
+        } else {
+          drawSoftFlake(ctx, flake);
+        }
+      }
+
+      animationId = requestAnimationFrame(render);
+    }
+
+    animationId = requestAnimationFrame(render);
+
+    // 6. Graceful 10-second teardown:
+    // - At 8 seconds: start 2-second smooth fadeout
+    // - At 10.2 seconds: stop RAF and remove canvas completely
+    setTimeout(() => {
+      canvas.style.opacity = '0';
+    }, 8000);
+
+    setTimeout(() => {
+      isRunning = false;
+      cancelAnimationFrame(animationId);
+      window.removeEventListener('resize', resize);
+      if (canvas.parentNode) {
+        canvas.parentNode.removeChild(canvas);
+      }
+    }, 10200);
+  }
+
+  // Initialize on DOM ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFallingSnow);
+  } else {
+    initFallingSnow();
+  }
+</script>

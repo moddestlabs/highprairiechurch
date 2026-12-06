@@ -42,11 +42,12 @@
     const params = new URLSearchParams(window.location.search);
     const previewParam = params.get('season');
     const forceLeaves = params.has('leaves');
+    const otherForced = params.has('snow') || params.has('fireworks');
 
     let isAutumn = false;
     if (previewParam === 'autumn' || forceLeaves) {
       isAutumn = true;
-    } else if (!previewParam) {
+    } else if (!previewParam && !otherForced) {
       const autumn = SEASONS.find(s => s.id === 'autumn');
       if (autumn) {
         const now = new Date();

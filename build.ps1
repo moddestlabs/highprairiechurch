@@ -51,7 +51,7 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 # 4. Determine URL
-$siteUrl = "http://127.0.0.1:$Port/highprairiechurch/"
+$siteUrl = "http://127.0.0.1:$Port/"
 
 # 5. Launch in default browser
 if (-not $NoOpen) {
