@@ -14,15 +14,14 @@ const dateFormatted = bulletin?.date
       day: 'numeric',
       timeZone: 'UTC',
     })
-  : 'Sunday, November 22, 2026';
+  : 'Sunday, December 6, 2026';
 
 const pages = bulletin?.pages || [
-  { title: "Bulletin Cover", image: "/images/bulletin-2026-11-22-page-1-cover.jpg" },
-  { title: "Order of Worship", image: "/images/bulletin-2026-11-22-page-2-order-of-worship.jpg" },
-  { title: "Upcoming Events & Announcements", image: "/images/bulletin-2026-11-22-page-3-announcements.jpg" },
-  { title: "Church Info & Schedule", image: "/images/bulletin-2026-11-22-page-4-schedule.jpg" },
-  { title: "Prayer List & Daily Bible Reading", image: "/images/bulletin-2026-11-22-page-5-prayer-list.png" },
-  { title: "Sermon Notes – 1 Thessalonians 1:6-10", image: "/images/bulletin-2026-11-22-page-6-sermon-notes.png" },
+  { title: "Bulletin Cover", image: "/images/bulletin-2026-12-06-page-1-cover.jpg" },
+  { title: "Order of Worship", image: "/images/bulletin-2026-12-06-page-2-order-of-worship.png" },
+  { title: "Upcoming Events & Announcements", image: "/images/bulletin-2026-12-06-page-3-announcements.png" },
+  { title: "Church Info & Schedule", image: "/images/bulletin-2026-12-06-page-4-schedule.jpg" },
+  { title: "Sermon Notes – 1 Thessalonians 2:1-13 (Part 1)", image: "/images/bulletin-2026-12-06-page-5-sermon-notes.png" },
 ];
 ---
 
@@ -42,7 +41,7 @@ const pages = bulletin?.pages || [
       <p class="service-time">10:45 AM Morning Worship Service</p>
       {bulletin?.announcements && (
         <p class="bulletin-announcement-callout">
-          🍂 <strong>Special Note:</strong> {bulletin.announcements}
+          ❄️ <strong>Special Note:</strong> {bulletin.announcements}
         </p>
       )}
       <h3 class="bulletin-date-title">Church Bulletin for {dateFormatted}</h3>
