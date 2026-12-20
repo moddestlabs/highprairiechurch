@@ -9,6 +9,10 @@ node_modules/
 site-mirror/
 backup/
 
+# Local environment variables (API keys, secrets)
+.env
+.env.*
+
 # OS and Editor files
 .DS_Store
 Thumbs.db

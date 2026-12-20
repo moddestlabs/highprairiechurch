@@ -1,0 +1,117 @@
+name: Draft Sermon Post from YouTube
+
+on:
+  schedule:
+    # Runs Sunday evening (22:30 UTC / 4:30 PM CST) and Monday morning (14:00 UTC / 8:00 AM CST)
+    # after YouTube has finished processing the Sunday livestream.
+    - cron: '30 22 * * 0'
+    - cron: '0 14 * * 1'
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: 'YouTube Video ID or URL (leave blank to use latest-video.json)'
+        required: false
+        default: ''
+      sermon_date:
+        description: 'Sermon date in YYYY-MM-DD format (optional override)'
+        required: false
+        default: ''
+      force:
+        description: 'Overwrite if sermon file already exists'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  draft-sermon:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate draft sermon post with Gemini
+        id: generate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          ARGS="--meta-output /tmp/sermon-meta.json"
+          if [ -n "${{ inputs.video_id }}" ]; then
+            ARGS="$ARGS --video-id ${{ inputs.video_id }}"
+          fi
+          if [ -n "${{ inputs.sermon_date }}" ]; then
+            ARGS="$ARGS --date ${{ inputs.sermon_date }}"
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+
+          node scripts/generate-sermon-post.mjs $ARGS
+
+          if [ -n "$(git status --porcelain src/content/sermons/)" ]; then
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open Pull Request for review
+        if: steps.generate.outputs.has_changes == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          OUTPUT_PATH=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/sermon-meta.json','utf8')).outputPath)")
+          POST_TITLE=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/sermon-meta.json','utf8')).postTitle)")
+          SERMON_TITLE=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/sermon-meta.json','utf8')).sermonTitle)")
+          SERMON_DATE=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/sermon-meta.json','utf8')).date)")
+          SCRIPTURE=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/sermon-meta.json','utf8')).scripture)")
+          PREACHER=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/sermon-meta.json','utf8')).preacher)")
+          YOUTUBE_URL=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/tmp/sermon-meta.json','utf8')).youtubeUrl)")
+          SECTIONS=$(node -e "const s=JSON.parse(require('fs').readFileSync('/tmp/sermon-meta.json','utf8')).sections; console.log(\`- Service Opening: \${s.openingStart} – \${s.sermonStart}\n- Sermon: \${s.sermonStart} – \${s.sermonEnd}\n- Service Closing: \${s.sermonEnd} – \${s.closingEnd}\`)")
+
+          BRANCH="sermon-draft/${SERMON_DATE}"
+
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+          git checkout -b "$BRANCH"
+          git add "$OUTPUT_PATH"
+          git commit -m "feat(sermons): draft ${POST_TITLE}"
+          git push --force origin "$BRANCH"
+
+          PR_BODY=$(cat <<EOF
+          ## Automated Sermon Draft: ${POST_TITLE}
+
+          - **Message Title:** ${SERMON_TITLE}
+          - **Date:** ${SERMON_DATE}
+          - **Preacher:** ${PREACHER}
+          - **Primary Scripture:** ${SCRIPTURE}
+          - **Source Video:** ${YOUTUBE_URL}
+          - **File:** \`${OUTPUT_PATH}\`
+
+          ### Detected Service Sections
+          ${SECTIONS}
+
+          ### Review Checklist
+          - [ ] Verify sermon title, date, and preacher name
+          - [ ] Spot-check Scripture references and quotations
+          - [ ] Spot-check proper nouns and section headings
+          - [ ] Merge PR to publish to the Sermons page
+          EOF
+          )
+
+          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --title "Draft Sermon: ${POST_TITLE}" --body "$PR_BODY"
+          else
+            gh pr create --title "Draft Sermon: ${POST_TITLE}" --body "$PR_BODY" --head "$BRANCH"
+          fi
