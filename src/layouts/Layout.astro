@@ -1,5 +1,6 @@
 ---
 import SeasonalUtilityBar from '../components/SeasonalUtilityBar.astro';
+import InclementWeatherBanner from '../components/InclementWeatherBanner.astro';
 import { getActiveSeason } from '../config/seasons';
 
 interface Props {
@@ -601,6 +602,9 @@ const buildSeason = getActiveSeason();
 
   <!-- Seasonal Top Utility Bar (Auto-managed by date/season) -->
   <SeasonalUtilityBar />
+
+  <!-- Inclement Weather Plan Notice Bar -->
+  <InclementWeatherBanner />
 
   <!-- Original Header -->
   <header class="site-header">

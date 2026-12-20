@@ -80,7 +80,7 @@ export const SEASONS: SeasonConfig[] = [
       start: { month: 12, day: 15 },
       end: { month: 12, day: 25 },
       icon: '🎄',
-      text: 'Celebrate Advent with us! Christmas Eve Candlelight Service — Dec 24 at 6:00 PM',
+      text: 'Celebrate Advent with us! Christmas Eve Candlelight Service — Dec 24 at 7:00 PM',
       linkText: 'Service Details →',
       linkUrl: '/bulletin/',
     },

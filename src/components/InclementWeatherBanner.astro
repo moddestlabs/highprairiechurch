@@ -1,0 +1,104 @@
+---
+// Site-wide Inclement Weather Plan notice bar
+---
+
+<div class="weather-notice-bar" role="region" aria-label="Inclement Weather Plan">
+  <div class="weather-notice-inner">
+    <svg
+      class="weather-notice-icon"
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 15.25" />
+      <line x1="8" y1="16" x2="8.01" y2="16" />
+      <line x1="8" y1="20" x2="8.01" y2="20" />
+      <line x1="12" y1="18" x2="12.01" y2="18" />
+      <line x1="12" y1="22" x2="12.01" y2="22" />
+      <line x1="16" y1="16" x2="16.01" y2="16" />
+      <line x1="16" y1="20" x2="16.01" y2="20" />
+    </svg>
+    <p class="weather-notice-text">
+      <strong>Inclement Weather Plan:</strong> Closings or delays for church services or other events will be posted to KCTV5 (<a href="https://www.kctv5.com" target="_blank" rel="noopener noreferrer" class="weather-notice-link">www.kctv5.com</a>), as well as the church website.
+    </p>
+  </div>
+</div>
+
+<style>
+  .weather-notice-bar {
+    width: 100%;
+    background-color: #edf4fa;
+    color: #1a2b42;
+    border-bottom: 1px solid rgba(24, 32, 111, 0.14);
+    font-family: var(--font-body, 'Rubik', sans-serif);
+    font-size: 14px;
+    line-height: 1.45;
+    padding: 8px 16px;
+    position: relative;
+    z-index: 95;
+  }
+
+  .weather-notice-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .weather-notice-icon {
+    flex-shrink: 0;
+    color: #2b5785;
+  }
+
+  .weather-notice-text {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+    color: #1a2b42;
+  }
+
+  .weather-notice-text strong {
+    font-weight: 700;
+    color: #14213d;
+  }
+
+  .weather-notice-link {
+    color: var(--color-navy, #18206f);
+    font-weight: 600;
+    text-decoration: underline;
+    transition: opacity 0.2s ease;
+  }
+
+  .weather-notice-link:hover {
+    opacity: 0.8;
+    text-decoration: none;
+  }
+
+  @media (max-width: 600px) {
+    .weather-notice-bar {
+      padding: 8px 12px;
+    }
+
+    .weather-notice-inner {
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .weather-notice-icon {
+      margin-top: 2px;
+    }
+
+    .weather-notice-text {
+      font-size: 13px;
+    }
+  }
+</style>
