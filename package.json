@@ -9,6 +9,7 @@
     "preview": "astro preview",
     "update-sermon": "node scripts/update-latest-sermon.mjs",
     "generate-sermon": "node scripts/generate-sermon-post.mjs",
+    "update-reading-plan": "node scripts/update-reading-plan.mjs",
     "optimize-images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {

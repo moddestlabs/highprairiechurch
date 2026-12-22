@@ -50,6 +50,11 @@ const pages = rawPages.filter(
         </p>
       )}
       <h3 class="bulletin-date-title">Church Bulletin for {dateFormatted}</h3>
+      <div class="reading-plan-callout">
+        <a href={`${base}/reading-plan/`} class="btn btn-gold reading-plan-btn">
+          📖 View This Week's Daily Bible Reading Plan
+        </a>
+      </div>
     </div>
 
     <!-- Quick Page Jump Navigation -->
@@ -154,6 +159,16 @@ const pages = rawPages.filter(
     margin-top: 18px;
     padding-top: 16px;
     border-top: 2px solid var(--pagelayer-color-primary);
+  }
+
+  .reading-plan-callout {
+    margin-top: 16px;
+  }
+
+  .reading-plan-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
   }
 
   /* Quick Navigation Chips */

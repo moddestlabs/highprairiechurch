@@ -10,4 +10,5 @@
   2. **Exclude any page containing the Prayer List** (e.g., "Prayer List", "Prayer List & Daily Bible Reading", or any scan/image of prayer requests).
   3. **Do NOT save or commit Prayer List images** to `public/images/` or any other directory published to the website.
   4. **Do NOT reference Prayer List pages** in `src/content/bulletins/current-bulletin.md`, `src/pages/bulletin.astro`, or any other site file.
-  5. If a source bulletin PDF or set of scans includes a Prayer List page, skip that page completely and only publish the remaining public pages (e.g., Cover, Order of Worship, Announcements, Schedule, Sermon Notes).
+  5. **Extract ONLY the Daily Bible Reading Plan** from the Prayer List & Daily Bible Reading page by running `npm run update-reading-plan -- --image "<source-file>" --week YYYY-MM-DD` (never copying the source image into the repository). This updates `src/data/reading-plan.json` and bundles BSB, WEB, and KJV Scripture text directly into `/reading-plan/`.
+  6. Publish only the remaining public bulletin pages (e.g., Cover, Order of Worship, Announcements, Schedule, Sermon Notes). See `.agents/skills/update-bulletin/SKILL.md` for the full step-by-step bulletin update workflow.
