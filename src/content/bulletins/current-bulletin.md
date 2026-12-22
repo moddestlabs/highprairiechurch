@@ -14,8 +14,6 @@ pages:
     image: "/images/bulletin-2026-12-20-page-3-announcements.png"
   - title: "Church Info & Schedule"
     image: "/images/bulletin-2026-12-20-page-4-schedule.jpg"
-  - title: "Prayer List & Daily Bible Reading"
-    image: "/images/bulletin-2026-12-20-page-5-prayer-list.png"
   - title: "Sermon Notes – “O Little Town of Bethlehem” (Micah 5:2)"
     image: "/images/bulletin-2026-12-20-page-6-sermon-notes.png"
 ---
