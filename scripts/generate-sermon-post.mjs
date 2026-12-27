@@ -251,6 +251,17 @@ const RESPONSE_SCHEMA = {
   ],
 };
 
+const MAX_GEMINI_ATTEMPTS = 3;
+const BASE_RETRY_DELAY_MS = 15_000;
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function isRetryableStatus(status) {
+  return status === 408 || status === 429 || status >= 500;
+}
+
 async function callGemini({ apiKey, model, videoId, dateHint }) {
   const youtubeUrl = `https://www.youtube.com/watch?v=${videoId}`;
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
@@ -288,34 +299,63 @@ async function callGemini({ apiKey, model, videoId, dateHint }) {
     },
   };
 
-  const response = await fetch(endpoint, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-goog-api-key': apiKey,
-    },
-    body: JSON.stringify(payload),
-  });
+  let lastError;
+  for (let attempt = 1; attempt <= MAX_GEMINI_ATTEMPTS; attempt++) {
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': apiKey,
+        },
+        body: JSON.stringify(payload),
+      });
 
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(`Gemini API error (${response.status}): ${errText}`);
+      if (!response.ok) {
+        const errText = await response.text();
+        const err = new Error(`Gemini API error (${response.status}): ${errText}`);
+        if (isRetryableStatus(response.status) && attempt < MAX_GEMINI_ATTEMPTS) {
+          const delayMs = BASE_RETRY_DELAY_MS * attempt;
+          console.warn(
+            `[Gemini] Attempt ${attempt}/${MAX_GEMINI_ATTEMPTS} failed (${response.status}). Retrying in ${delayMs / 1000}s...`
+          );
+          lastError = err;
+          await sleep(delayMs);
+          continue;
+        }
+        throw err;
+      }
+
+      const data = await response.json();
+      const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!text) {
+        throw new Error(`Gemini returned no text content. Full response: ${JSON.stringify(data).slice(0, 500)}`);
+      }
+
+      const usage = data.usageMetadata;
+      if (usage) {
+        console.log(
+          `[Gemini] Token usage — prompt: ${usage.promptTokenCount ?? '?'}, output: ${usage.candidatesTokenCount ?? '?'}, total: ${usage.totalTokenCount ?? '?'}`
+        );
+      }
+
+      return JSON.parse(text);
+    } catch (err) {
+      lastError = err;
+      const isNonRetryableApiError =
+        err.message && /^Gemini API error \((4\d\d)\)/.test(err.message) && !/Gemini API error \((408|429)\)/.test(err.message);
+      if (isNonRetryableApiError || attempt >= MAX_GEMINI_ATTEMPTS) {
+        throw err;
+      }
+      const delayMs = BASE_RETRY_DELAY_MS * attempt;
+      console.warn(
+        `[Gemini] Attempt ${attempt}/${MAX_GEMINI_ATTEMPTS} failed (${err.message}). Retrying in ${delayMs / 1000}s...`
+      );
+      await sleep(delayMs);
+    }
   }
 
-  const data = await response.json();
-  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!text) {
-    throw new Error(`Gemini returned no text content. Full response: ${JSON.stringify(data).slice(0, 500)}`);
-  }
-
-  const usage = data.usageMetadata;
-  if (usage) {
-    console.log(
-      `[Gemini] Token usage — prompt: ${usage.promptTokenCount ?? '?'}, output: ${usage.candidatesTokenCount ?? '?'}, total: ${usage.totalTokenCount ?? '?'}`
-    );
-  }
-
-  return JSON.parse(text);
+  throw lastError;
 }
 
 function toChurchLocalDate(isoTimestamp) {
@@ -416,7 +456,8 @@ async function main() {
     '',
   ].join('\n');
 
-  const markdown = `${frontmatter}${result.bodyMarkdown.trim()}\n`;
+  const normalizedBody = result.bodyMarkdown.trim().replace(/^#+\s+/, '');
+  const markdown = `${frontmatter}${normalizedBody}\n`;
 
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
   fs.writeFileSync(outputPath, markdown, 'utf-8');
