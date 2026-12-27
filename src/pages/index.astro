@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import SeasonalSpotlight from '../components/SeasonalSpotlight.astro';
+import InlineNoticeSpotlight from '../components/InlineNoticeSpotlight.astro';
 import FallingLeaves from '../components/FallingLeaves.astro';
 import FallingSnow from '../components/FallingSnow.astro';
 import NewYearsFireworks from '../components/NewYearsFireworks.astro';
@@ -209,6 +210,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       </div>
     </div>
   </section>
+
+  <!-- Special / Memorial Inline Notices (Same styling as SeasonalSpotlight) -->
+  <InlineNoticeSpotlight />
 
   <!-- Seasonal Spotlight Feature Card (Auto-managed by date/season) -->
   <SeasonalSpotlight />
