@@ -27,8 +27,8 @@ export interface InlineNoticeConfig {
   scriptureRef?: string;
   description: string;
   details?: NoticeDetailItem[];
-  buttonText: string;
-  buttonUrl: string;
+  buttonText?: string;
+  buttonUrl?: string;
 }
 
 export const INLINE_NOTICES: InlineNoticeConfig[] = [
@@ -36,7 +36,6 @@ export const INLINE_NOTICES: InlineNoticeConfig[] = [
     id: 'susan-stafford-memorial',
     enabled: true,
     // Automatically displays through the day after the Jan 2, 2027 memorial service.
-    // The permanent memorial page at /memorial/susan-stafford/ remains live indefinitely.
     startDate: '2026-12-26',
     endDate: '2027-01-03',
     colors: {
@@ -69,8 +68,6 @@ export const INLINE_NOTICES: InlineNoticeConfig[] = [
         note: 'Held here at HPC as requested by Susan',
       },
     ],
-    buttonText: 'Visit Susan’s Memorial Page',
-    buttonUrl: '/memorial/susan-stafford/',
   },
 ];
 
