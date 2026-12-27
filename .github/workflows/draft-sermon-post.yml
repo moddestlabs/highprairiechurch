@@ -19,11 +19,15 @@ on:
         type: boolean
         default: false
   schedule:
-    # Safety-net fallbacks on Sunday evening (22:30 UTC / 4:30 PM CST) and Monday morning
-    # (14:00 UTC / 8:00 AM CST) in case YouTube was still processing the livestream when
-    # Auto-Update Sunday Sermon Video ran. Skips early if the sermon already exists on main.
-    - cron: '30 22 * * 0'
-    - cron: '0 14 * * 1'
+    # YouTube can take 8–24 hours after a Sunday livestream ends to finish transcoding
+    # the replay into standard VOD formats supported by Gemini. These windows retry
+    # automatically across Sunday evening through Tuesday morning, and exit immediately
+    # (with zero API calls) once the sermon file exists on main.
+    - cron: '30 22 * * 0' # Sun 4:30 PM CST
+    - cron: '0 4 * * 1'   # Sun 10:00 PM CST
+    - cron: '0 14 * * 1'  # Mon 8:00 AM CST
+    - cron: '0 20 * * 1'  # Mon 2:00 PM CST
+    - cron: '0 14 * * 2'  # Tue 8:00 AM CST (final safety net)
   workflow_dispatch:
     inputs:
       video_id:
@@ -76,6 +80,9 @@ jobs:
           fi
           if [ "${{ inputs.force }}" = "true" ]; then
             ARGS="$ARGS --force"
+          fi
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
+            ARGS="$ARGS --allow-pending"
           fi
 
           node scripts/generate-sermon-post.mjs $ARGS

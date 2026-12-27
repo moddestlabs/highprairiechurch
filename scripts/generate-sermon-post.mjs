@@ -103,6 +103,7 @@ function parseArgs(argv) {
     metaOutput: '',
     model: '',
     force: false,
+    allowPending: false,
   };
 
   for (let i = 0; i < argv.length; i++) {
@@ -119,6 +120,8 @@ function parseArgs(argv) {
       args.model = argv[++i] || '';
     } else if (token === '--force') {
       args.force = true;
+    } else if (token === '--allow-pending') {
+      args.allowPending = true;
     } else if (!token.startsWith('--') && !args.videoId) {
       args.videoId = token;
     }
@@ -358,6 +361,14 @@ async function callGemini({ apiKey, model, videoId, dateHint }) {
   throw lastError;
 }
 
+function isYouTubeStillProcessingError(err) {
+  const msg = String(err?.message || '');
+  return (
+    msg.includes('no supported video format is available') ||
+    /Gemini API error \(400\).*YouTube video cannot be processed/s.test(msg)
+  );
+}
+
 function toChurchLocalDate(isoTimestamp) {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date(isoTimestamp));
 }
@@ -424,7 +435,18 @@ async function main() {
     }
   }
 
-  const result = await callGemini({ apiKey, model, videoId, dateHint });
+  let result;
+  try {
+    result = await callGemini({ apiKey, model, videoId, dateHint });
+  } catch (err) {
+    if (args.allowPending && isYouTubeStillProcessingError(err)) {
+      console.log(
+        `[Sermon] YouTube livestream replay (${videoId}) is still being transcoded into standard VOD formats by YouTube. Skipping for now; the next scheduled run will retry automatically.`
+      );
+      return;
+    }
+    throw err;
+  }
 
   const resolvedDate = args.date || result.sermonDate || dateHint || toChurchLocalDate(new Date().toISOString());
   const dateParts = formatSermonDateParts(resolvedDate);
