@@ -1,0 +1,449 @@
+{
+  "id": "nt-3year",
+  "name": "3-Year New Testament",
+  "fullTitle": "3-Year New Testament Reading Plan",
+  "shortSubtitle": "2027–2029 • Monthly Pace",
+  "cadence": "monthly",
+  "years": [2027, 2028, 2029],
+  "periods": [
+    {
+      "id": "2027-01",
+      "number": 1,
+      "year": 2027,
+      "month": 1,
+      "label": "January 2027",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-31",
+      "sections": [
+        { "group": "NT", "label": "Matthew 1–7", "book": "MAT", "start": 1, "end": 7 }
+      ]
+    },
+    {
+      "id": "2027-02",
+      "number": 2,
+      "year": 2027,
+      "month": 2,
+      "label": "February 2027",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-28",
+      "sections": [
+        { "group": "NT", "label": "Matthew 8–14", "book": "MAT", "start": 8, "end": 14 }
+      ]
+    },
+    {
+      "id": "2027-03",
+      "number": 3,
+      "year": 2027,
+      "month": 3,
+      "label": "March 2027",
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-31",
+      "sections": [
+        { "group": "NT", "label": "Matthew 15–21", "book": "MAT", "start": 15, "end": 21 }
+      ]
+    },
+    {
+      "id": "2027-04",
+      "number": 4,
+      "year": 2027,
+      "month": 4,
+      "label": "April 2027",
+      "startDate": "2027-04-01",
+      "endDate": "2027-04-30",
+      "sections": [
+        { "group": "NT", "label": "Matthew 22–28", "book": "MAT", "start": 22, "end": 28 }
+      ]
+    },
+    {
+      "id": "2027-05",
+      "number": 5,
+      "year": 2027,
+      "month": 5,
+      "label": "May 2027",
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-31",
+      "sections": [
+        { "group": "NT", "label": "1 John", "book": "1JN", "start": 1, "end": 5 },
+        { "group": "NT", "label": "2 John", "book": "2JN", "start": 1, "end": 1 },
+        { "group": "NT", "label": "3 John", "book": "3JN", "start": 1, "end": 1 }
+      ]
+    },
+    {
+      "id": "2027-06",
+      "number": 6,
+      "year": 2027,
+      "month": 6,
+      "label": "June 2027",
+      "startDate": "2027-06-01",
+      "endDate": "2027-06-30",
+      "sections": [
+        { "group": "NT", "label": "1 Peter", "book": "1PE", "start": 1, "end": 5 }
+      ]
+    },
+    {
+      "id": "2027-07",
+      "number": 7,
+      "year": 2027,
+      "month": 7,
+      "label": "July 2027",
+      "startDate": "2027-07-01",
+      "endDate": "2027-07-31",
+      "sections": [
+        { "group": "NT", "label": "2 Peter", "book": "2PE", "start": 1, "end": 3 },
+        { "group": "NT", "label": "Jude", "book": "JUD", "start": 1, "end": 1 }
+      ]
+    },
+    {
+      "id": "2027-08",
+      "number": 8,
+      "year": 2027,
+      "month": 8,
+      "label": "August 2027",
+      "startDate": "2027-08-01",
+      "endDate": "2027-08-31",
+      "sections": [
+        { "group": "NT", "label": "Mark 1–8", "book": "MRK", "start": 1, "end": 8 }
+      ]
+    },
+    {
+      "id": "2027-09",
+      "number": 9,
+      "year": 2027,
+      "month": 9,
+      "label": "September 2027",
+      "startDate": "2027-09-01",
+      "endDate": "2027-09-30",
+      "sections": [
+        { "group": "NT", "label": "Mark 9–16", "book": "MRK", "start": 9, "end": 16 }
+      ]
+    },
+    {
+      "id": "2027-10",
+      "number": 10,
+      "year": 2027,
+      "month": 10,
+      "label": "October 2027",
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-31",
+      "sections": [
+        { "group": "NT", "label": "1 Corinthians 1–8", "book": "1CO", "start": 1, "end": 8 }
+      ]
+    },
+    {
+      "id": "2027-11",
+      "number": 11,
+      "year": 2027,
+      "month": 11,
+      "label": "November 2027",
+      "startDate": "2027-11-01",
+      "endDate": "2027-11-30",
+      "sections": [
+        { "group": "NT", "label": "1 Corinthians 9–16", "book": "1CO", "start": 9, "end": 16 }
+      ]
+    },
+    {
+      "id": "2027-12",
+      "number": 12,
+      "year": 2027,
+      "month": 12,
+      "label": "December 2027",
+      "startDate": "2027-12-01",
+      "endDate": "2027-12-31",
+      "sections": [
+        { "group": "NT", "label": "Galatians", "book": "GAL", "start": 1, "end": 6 }
+      ]
+    },
+    {
+      "id": "2028-01",
+      "number": 13,
+      "year": 2028,
+      "month": 1,
+      "label": "January 2028",
+      "startDate": "2028-01-01",
+      "endDate": "2028-01-31",
+      "sections": [
+        { "group": "NT", "label": "Luke 1–8", "book": "LUK", "start": 1, "end": 8 }
+      ]
+    },
+    {
+      "id": "2028-02",
+      "number": 14,
+      "year": 2028,
+      "month": 2,
+      "label": "February 2028",
+      "startDate": "2028-02-01",
+      "endDate": "2028-02-29",
+      "sections": [
+        { "group": "NT", "label": "Luke 9–16", "book": "LUK", "start": 9, "end": 16 }
+      ]
+    },
+    {
+      "id": "2028-03",
+      "number": 15,
+      "year": 2028,
+      "month": 3,
+      "label": "March 2028",
+      "startDate": "2028-03-01",
+      "endDate": "2028-03-31",
+      "sections": [
+        { "group": "NT", "label": "Luke 17–24", "book": "LUK", "start": 17, "end": 24 }
+      ]
+    },
+    {
+      "id": "2028-04",
+      "number": 16,
+      "year": 2028,
+      "month": 4,
+      "label": "April 2028",
+      "startDate": "2028-04-01",
+      "endDate": "2028-04-30",
+      "sections": [
+        { "group": "NT", "label": "Acts 1–7", "book": "ACT", "start": 1, "end": 7 }
+      ]
+    },
+    {
+      "id": "2028-05",
+      "number": 17,
+      "year": 2028,
+      "month": 5,
+      "label": "May 2028",
+      "startDate": "2028-05-01",
+      "endDate": "2028-05-31",
+      "sections": [
+        { "group": "NT", "label": "Acts 8–14", "book": "ACT", "start": 8, "end": 14 }
+      ]
+    },
+    {
+      "id": "2028-06",
+      "number": 18,
+      "year": 2028,
+      "month": 6,
+      "label": "June 2028",
+      "startDate": "2028-06-01",
+      "endDate": "2028-06-30",
+      "sections": [
+        { "group": "NT", "label": "Acts 15–21", "book": "ACT", "start": 15, "end": 21 }
+      ]
+    },
+    {
+      "id": "2028-07",
+      "number": 19,
+      "year": 2028,
+      "month": 7,
+      "label": "July 2028",
+      "startDate": "2028-07-01",
+      "endDate": "2028-07-31",
+      "sections": [
+        { "group": "NT", "label": "Acts 22–28", "book": "ACT", "start": 22, "end": 28 }
+      ]
+    },
+    {
+      "id": "2028-08",
+      "number": 20,
+      "year": 2028,
+      "month": 8,
+      "label": "August 2028",
+      "startDate": "2028-08-01",
+      "endDate": "2028-08-31",
+      "sections": [
+        { "group": "NT", "label": "James", "book": "JAS", "start": 1, "end": 5 }
+      ]
+    },
+    {
+      "id": "2028-09",
+      "number": 21,
+      "year": 2028,
+      "month": 9,
+      "label": "September 2028",
+      "startDate": "2028-09-01",
+      "endDate": "2028-09-30",
+      "sections": [
+        { "group": "NT", "label": "2 Corinthians 1–7", "book": "2CO", "start": 1, "end": 7 }
+      ]
+    },
+    {
+      "id": "2028-10",
+      "number": 22,
+      "year": 2028,
+      "month": 10,
+      "label": "October 2028",
+      "startDate": "2028-10-01",
+      "endDate": "2028-10-31",
+      "sections": [
+        { "group": "NT", "label": "2 Corinthians 8–13", "book": "2CO", "start": 8, "end": 13 }
+      ]
+    },
+    {
+      "id": "2028-11",
+      "number": 23,
+      "year": 2028,
+      "month": 11,
+      "label": "November 2028",
+      "startDate": "2028-11-01",
+      "endDate": "2028-11-30",
+      "sections": [
+        { "group": "NT", "label": "Hebrews 1–7", "book": "HEB", "start": 1, "end": 7 }
+      ]
+    },
+    {
+      "id": "2028-12",
+      "number": 24,
+      "year": 2028,
+      "month": 12,
+      "label": "December 2028",
+      "startDate": "2028-12-01",
+      "endDate": "2028-12-31",
+      "sections": [
+        { "group": "NT", "label": "Hebrews 8–13", "book": "HEB", "start": 8, "end": 13 }
+      ]
+    },
+    {
+      "id": "2029-01",
+      "number": 25,
+      "year": 2029,
+      "month": 1,
+      "label": "January 2029",
+      "startDate": "2029-01-01",
+      "endDate": "2029-01-31",
+      "sections": [
+        { "group": "NT", "label": "John 1–7", "book": "JHN", "start": 1, "end": 7 }
+      ]
+    },
+    {
+      "id": "2029-02",
+      "number": 26,
+      "year": 2029,
+      "month": 2,
+      "label": "February 2029",
+      "startDate": "2029-02-01",
+      "endDate": "2029-02-28",
+      "sections": [
+        { "group": "NT", "label": "John 8–16", "book": "JHN", "start": 8, "end": 16 }
+      ]
+    },
+    {
+      "id": "2029-03",
+      "number": 27,
+      "year": 2029,
+      "month": 3,
+      "label": "March 2029",
+      "startDate": "2029-03-01",
+      "endDate": "2029-03-31",
+      "sections": [
+        { "group": "NT", "label": "John 17–21", "book": "JHN", "start": 17, "end": 21 }
+      ]
+    },
+    {
+      "id": "2029-04",
+      "number": 28,
+      "year": 2029,
+      "month": 4,
+      "label": "April 2029",
+      "startDate": "2029-04-01",
+      "endDate": "2029-04-30",
+      "sections": [
+        { "group": "NT", "label": "Romans 1–8", "book": "ROM", "start": 1, "end": 8 }
+      ]
+    },
+    {
+      "id": "2029-05",
+      "number": 29,
+      "year": 2029,
+      "month": 5,
+      "label": "May 2029",
+      "startDate": "2029-05-01",
+      "endDate": "2029-05-31",
+      "sections": [
+        { "group": "NT", "label": "Romans 9–16", "book": "ROM", "start": 9, "end": 16 }
+      ]
+    },
+    {
+      "id": "2029-06",
+      "number": 30,
+      "year": 2029,
+      "month": 6,
+      "label": "June 2029",
+      "startDate": "2029-06-01",
+      "endDate": "2029-06-30",
+      "sections": [
+        { "group": "NT", "label": "1 Thessalonians", "book": "1TH", "start": 1, "end": 5 },
+        { "group": "NT", "label": "2 Thessalonians", "book": "2TH", "start": 1, "end": 3 }
+      ]
+    },
+    {
+      "id": "2029-07",
+      "number": 31,
+      "year": 2029,
+      "month": 7,
+      "label": "July 2029",
+      "startDate": "2029-07-01",
+      "endDate": "2029-07-31",
+      "sections": [
+        { "group": "NT", "label": "Philippians", "book": "PHP", "start": 1, "end": 4 },
+        { "group": "NT", "label": "Colossians", "book": "COL", "start": 1, "end": 4 }
+      ]
+    },
+    {
+      "id": "2029-08",
+      "number": 32,
+      "year": 2029,
+      "month": 8,
+      "label": "August 2029",
+      "startDate": "2029-08-01",
+      "endDate": "2029-08-31",
+      "sections": [
+        { "group": "NT", "label": "1 Timothy", "book": "1TI", "start": 1, "end": 6 },
+        { "group": "NT", "label": "Philemon", "book": "PHM", "start": 1, "end": 1 }
+      ]
+    },
+    {
+      "id": "2029-09",
+      "number": 33,
+      "year": 2029,
+      "month": 9,
+      "label": "September 2029",
+      "startDate": "2029-09-01",
+      "endDate": "2029-09-30",
+      "sections": [
+        { "group": "NT", "label": "2 Timothy", "book": "2TI", "start": 1, "end": 4 },
+        { "group": "NT", "label": "Titus", "book": "TIT", "start": 1, "end": 3 }
+      ]
+    },
+    {
+      "id": "2029-10",
+      "number": 34,
+      "year": 2029,
+      "month": 10,
+      "label": "October 2029",
+      "startDate": "2029-10-01",
+      "endDate": "2029-10-31",
+      "sections": [
+        { "group": "NT", "label": "Ephesians", "book": "EPH", "start": 1, "end": 6 }
+      ]
+    },
+    {
+      "id": "2029-11",
+      "number": 35,
+      "year": 2029,
+      "month": 11,
+      "label": "November 2029",
+      "startDate": "2029-11-01",
+      "endDate": "2029-11-30",
+      "sections": [
+        { "group": "NT", "label": "Revelation 1–11", "book": "REV", "start": 1, "end": 11 }
+      ]
+    },
+    {
+      "id": "2029-12",
+      "number": 36,
+      "year": 2029,
+      "month": 12,
+      "label": "December 2029",
+      "startDate": "2029-12-01",
+      "endDate": "2029-12-31",
+      "sections": [
+        { "group": "NT", "label": "Revelation 12–22", "book": "REV", "start": 12, "end": 22 }
+      ]
+    }
+  ]
+}

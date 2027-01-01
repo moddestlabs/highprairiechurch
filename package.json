@@ -10,6 +10,7 @@
     "update-sermon": "node scripts/update-latest-sermon.mjs",
     "generate-sermon": "node scripts/generate-sermon-post.mjs",
     "update-reading-plan": "node scripts/update-reading-plan.mjs",
+    "build-bible-data": "node scripts/build-bible-data.mjs",
     "optimize-images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {

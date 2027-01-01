@@ -1,0 +1,740 @@
+{
+  "id": "weekly-2027",
+  "name": "1-Year Full Bible",
+  "fullTitle": "2027 Weekly Bible Reading Plan",
+  "shortSubtitle": "52 Weeks • Old & New Testament",
+  "cadence": "weekly",
+  "years": [2027],
+  "periods": [
+    {
+      "id": "2027-w01",
+      "number": 1,
+      "year": 2027,
+      "label": "Jan. 1–10",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-10",
+      "sections": [
+        { "group": "OT", "label": "Genesis 1–10", "book": "GEN", "start": 1, "end": 10 },
+        { "group": "OT", "label": "Job 1–5", "book": "JOB", "start": 1, "end": 5 },
+        { "group": "OT", "label": "Isaiah 1–3", "book": "ISA", "start": 1, "end": 3 },
+        { "group": "NT", "label": "Matthew 1–5", "book": "MAT", "start": 1, "end": 5 }
+      ]
+    },
+    {
+      "id": "2027-w02",
+      "number": 2,
+      "year": 2027,
+      "label": "Jan. 11–17",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-17",
+      "sections": [
+        { "group": "OT", "label": "Genesis 11–20", "book": "GEN", "start": 11, "end": 20 },
+        { "group": "OT", "label": "Job 6–10", "book": "JOB", "start": 6, "end": 10 },
+        { "group": "OT", "label": "Isaiah 4–6", "book": "ISA", "start": 4, "end": 6 },
+        { "group": "NT", "label": "Matthew 6–10", "book": "MAT", "start": 6, "end": 10 }
+      ]
+    },
+    {
+      "id": "2027-w03",
+      "number": 3,
+      "year": 2027,
+      "label": "Jan. 18–24",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-24",
+      "sections": [
+        { "group": "OT", "label": "Genesis 21–30", "book": "GEN", "start": 21, "end": 30 },
+        { "group": "OT", "label": "Job 11–15", "book": "JOB", "start": 11, "end": 15 },
+        { "group": "OT", "label": "Isaiah 7–9", "book": "ISA", "start": 7, "end": 9 },
+        { "group": "NT", "label": "Matthew 11–15", "book": "MAT", "start": 11, "end": 15 }
+      ]
+    },
+    {
+      "id": "2027-w04",
+      "number": 4,
+      "year": 2027,
+      "label": "Jan. 25–31",
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-31",
+      "sections": [
+        { "group": "OT", "label": "Genesis 31–40", "book": "GEN", "start": 31, "end": 40 },
+        { "group": "OT", "label": "Job 16–20", "book": "JOB", "start": 16, "end": 20 },
+        { "group": "OT", "label": "Isaiah 10–12", "book": "ISA", "start": 10, "end": 12 },
+        { "group": "NT", "label": "Matthew 16–20", "book": "MAT", "start": 16, "end": 20 }
+      ]
+    },
+    {
+      "id": "2027-w05",
+      "number": 5,
+      "year": 2027,
+      "label": "Feb. 1–7",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-07",
+      "sections": [
+        { "group": "OT", "label": "Genesis 41–50", "book": "GEN", "start": 41, "end": 50 },
+        { "group": "OT", "label": "Job 21–25", "book": "JOB", "start": 21, "end": 25 },
+        { "group": "OT", "label": "Isaiah 13–15", "book": "ISA", "start": 13, "end": 15 },
+        { "group": "NT", "label": "Matthew 21–25", "book": "MAT", "start": 21, "end": 25 }
+      ]
+    },
+    {
+      "id": "2027-w06",
+      "number": 6,
+      "year": 2027,
+      "label": "Feb. 8–14",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-14",
+      "sections": [
+        { "group": "OT", "label": "Exodus 1–10", "book": "EXO", "start": 1, "end": 10 },
+        { "group": "OT", "label": "Job 26–30", "book": "JOB", "start": 26, "end": 30 },
+        { "group": "OT", "label": "Isaiah 16–18", "book": "ISA", "start": 16, "end": 18 },
+        { "group": "NT", "label": "Matthew 26–28", "book": "MAT", "start": 26, "end": 28 }
+      ]
+    },
+    {
+      "id": "2027-w07",
+      "number": 7,
+      "year": 2027,
+      "label": "Feb. 15–21",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-21",
+      "sections": [
+        { "group": "OT", "label": "Exodus 11–20", "book": "EXO", "start": 11, "end": 20 },
+        { "group": "OT", "label": "Job 31–35", "book": "JOB", "start": 31, "end": 35 },
+        { "group": "OT", "label": "Isaiah 19–21", "book": "ISA", "start": 19, "end": 21 },
+        { "group": "NT", "label": "1 John 1–5", "book": "1JN", "start": 1, "end": 5 }
+      ]
+    },
+    {
+      "id": "2027-w08",
+      "number": 8,
+      "year": 2027,
+      "label": "Feb. 22–28",
+      "startDate": "2027-02-22",
+      "endDate": "2027-02-28",
+      "sections": [
+        { "group": "OT", "label": "Exodus 21–30", "book": "EXO", "start": 21, "end": 30 },
+        { "group": "OT", "label": "Job 36–40", "book": "JOB", "start": 36, "end": 40 },
+        { "group": "OT", "label": "Isaiah 22–24", "book": "ISA", "start": 22, "end": 24 },
+        { "group": "NT", "label": "1 Peter 1–5", "book": "1PE", "start": 1, "end": 5 }
+      ]
+    },
+    {
+      "id": "2027-w09",
+      "number": 9,
+      "year": 2027,
+      "label": "March 1–7",
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-07",
+      "sections": [
+        { "group": "OT", "label": "Exodus 31–40", "book": "EXO", "start": 31, "end": 40 },
+        { "group": "OT", "label": "Job 41–42", "book": "JOB", "start": 41, "end": 42 },
+        { "group": "OT", "label": "Isaiah 25–30", "book": "ISA", "start": 25, "end": 30 },
+        { "group": "NT", "label": "2 Peter 1–3", "book": "2PE", "start": 1, "end": 3 },
+        { "group": "NT", "label": "Jude 1", "book": "JUD", "start": 1, "end": 1 }
+      ]
+    },
+    {
+      "id": "2027-w10",
+      "number": 10,
+      "year": 2027,
+      "label": "March 8–14",
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-14",
+      "sections": [
+        { "group": "OT", "label": "Leviticus 1–9", "book": "LEV", "start": 1, "end": 9 },
+        { "group": "OT", "label": "Psalm 1–5", "book": "PSA", "start": 1, "end": 5 },
+        { "group": "OT", "label": "Isaiah 31–34", "book": "ISA", "start": 31, "end": 34 },
+        { "group": "NT", "label": "1 Corinthians 1–6", "book": "1CO", "start": 1, "end": 6 }
+      ]
+    },
+    {
+      "id": "2027-w11",
+      "number": 11,
+      "year": 2027,
+      "label": "March 15–21",
+      "startDate": "2027-03-15",
+      "endDate": "2027-03-21",
+      "sections": [
+        { "group": "OT", "label": "Leviticus 10–18", "book": "LEV", "start": 10, "end": 18 },
+        { "group": "OT", "label": "Psalm 6–10", "book": "PSA", "start": 6, "end": 10 },
+        { "group": "OT", "label": "Isaiah 35–37", "book": "ISA", "start": 35, "end": 37 },
+        { "group": "NT", "label": "1 Corinthians 7–12", "book": "1CO", "start": 7, "end": 12 }
+      ]
+    },
+    {
+      "id": "2027-w12",
+      "number": 12,
+      "year": 2027,
+      "label": "March 22–28",
+      "startDate": "2027-03-22",
+      "endDate": "2027-03-28",
+      "sections": [
+        { "group": "OT", "label": "Leviticus 19–27", "book": "LEV", "start": 19, "end": 27 },
+        { "group": "OT", "label": "Psalm 11–15", "book": "PSA", "start": 11, "end": 15 },
+        { "group": "OT", "label": "Isaiah 38–40", "book": "ISA", "start": 38, "end": 40 },
+        { "group": "NT", "label": "1 Corinthians 13–16", "book": "1CO", "start": 13, "end": 16 },
+        { "group": "NT", "label": "Philemon 1", "book": "PHM", "start": 1, "end": 1 }
+      ]
+    },
+    {
+      "id": "2027-w13",
+      "number": 13,
+      "year": 2027,
+      "label": "March 29–April 4",
+      "startDate": "2027-03-29",
+      "endDate": "2027-04-04",
+      "sections": [
+        { "group": "OT", "label": "Numbers 1–9", "book": "NUM", "start": 1, "end": 9 },
+        { "group": "OT", "label": "Psalm 16–20", "book": "PSA", "start": 16, "end": 20 },
+        { "group": "OT", "label": "Isaiah 41–43", "book": "ISA", "start": 41, "end": 43 },
+        { "group": "NT", "label": "Galatians 1–6", "book": "GAL", "start": 1, "end": 6 }
+      ]
+    },
+    {
+      "id": "2027-w14",
+      "number": 14,
+      "year": 2027,
+      "label": "April 5–11",
+      "startDate": "2027-04-05",
+      "endDate": "2027-04-11",
+      "sections": [
+        { "group": "OT", "label": "Numbers 10–18", "book": "NUM", "start": 10, "end": 18 },
+        { "group": "OT", "label": "Psalm 16–20", "book": "PSA", "start": 16, "end": 20 },
+        { "group": "OT", "label": "Isaiah 44–46", "book": "ISA", "start": 44, "end": 46 },
+        { "group": "NT", "label": "Luke 1–8", "book": "LUK", "start": 1, "end": 8 }
+      ]
+    },
+    {
+      "id": "2027-w15",
+      "number": 15,
+      "year": 2027,
+      "label": "April 12–18",
+      "startDate": "2027-04-12",
+      "endDate": "2027-04-18",
+      "sections": [
+        { "group": "OT", "label": "Numbers 19–27", "book": "NUM", "start": 19, "end": 27 },
+        { "group": "OT", "label": "Psalm 21–25", "book": "PSA", "start": 21, "end": 25 },
+        { "group": "OT", "label": "Isaiah 47–49", "book": "ISA", "start": 47, "end": 49 },
+        { "group": "NT", "label": "Luke 9–16", "book": "LUK", "start": 9, "end": 16 }
+      ]
+    },
+    {
+      "id": "2027-w16",
+      "number": 16,
+      "year": 2027,
+      "label": "April 19–25",
+      "startDate": "2027-04-19",
+      "endDate": "2027-04-25",
+      "sections": [
+        { "group": "OT", "label": "Numbers 28–36", "book": "NUM", "start": 28, "end": 36 },
+        { "group": "OT", "label": "Psalm 26–30", "book": "PSA", "start": 26, "end": 30 },
+        { "group": "OT", "label": "Isaiah 50–52", "book": "ISA", "start": 50, "end": 52 },
+        { "group": "NT", "label": "Luke 17–24", "book": "LUK", "start": 17, "end": 24 }
+      ]
+    },
+    {
+      "id": "2027-w17",
+      "number": 17,
+      "year": 2027,
+      "label": "April 26–May 2",
+      "startDate": "2027-04-26",
+      "endDate": "2027-05-02",
+      "sections": [
+        { "group": "OT", "label": "Deuteronomy 1–10", "book": "DEU", "start": 1, "end": 10 },
+        { "group": "OT", "label": "Psalm 31–34", "book": "PSA", "start": 31, "end": 34 },
+        { "group": "OT", "label": "Isaiah 53–55", "book": "ISA", "start": 53, "end": 55 },
+        { "group": "NT", "label": "Acts 1–7", "book": "ACT", "start": 1, "end": 7 }
+      ]
+    },
+    {
+      "id": "2027-w18",
+      "number": 18,
+      "year": 2027,
+      "label": "May 3–9",
+      "startDate": "2027-05-03",
+      "endDate": "2027-05-09",
+      "sections": [
+        { "group": "OT", "label": "Deuteronomy 11–20", "book": "DEU", "start": 11, "end": 20 },
+        { "group": "OT", "label": "Psalm 35–38", "book": "PSA", "start": 35, "end": 38 },
+        { "group": "OT", "label": "Isaiah 56–58", "book": "ISA", "start": 56, "end": 58 },
+        { "group": "NT", "label": "Acts 8–14", "book": "ACT", "start": 8, "end": 14 }
+      ]
+    },
+    {
+      "id": "2027-w19",
+      "number": 19,
+      "year": 2027,
+      "label": "May 10–16",
+      "startDate": "2027-05-10",
+      "endDate": "2027-05-16",
+      "sections": [
+        { "group": "OT", "label": "Deuteronomy 21–30", "book": "DEU", "start": 21, "end": 30 },
+        { "group": "OT", "label": "Psalm 39–42", "book": "PSA", "start": 39, "end": 42 },
+        { "group": "OT", "label": "Isaiah 59–61", "book": "ISA", "start": 59, "end": 61 },
+        { "group": "NT", "label": "Acts 15–21", "book": "ACT", "start": 15, "end": 21 }
+      ]
+    },
+    {
+      "id": "2027-w20",
+      "number": 20,
+      "year": 2027,
+      "label": "May 17–23",
+      "startDate": "2027-05-17",
+      "endDate": "2027-05-23",
+      "sections": [
+        { "group": "OT", "label": "Deuteronomy 31–34", "book": "DEU", "start": 31, "end": 34 },
+        { "group": "OT", "label": "Psalm 43–50", "book": "PSA", "start": 43, "end": 50 },
+        { "group": "OT", "label": "Isaiah 62–66", "book": "ISA", "start": 62, "end": 66 },
+        { "group": "NT", "label": "Acts 22–28", "book": "ACT", "start": 22, "end": 28 }
+      ]
+    },
+    {
+      "id": "2027-w21",
+      "number": 21,
+      "year": 2027,
+      "label": "May 24–30",
+      "startDate": "2027-05-24",
+      "endDate": "2027-05-30",
+      "sections": [
+        { "group": "OT", "label": "Joshua 1–8", "book": "JOS", "start": 1, "end": 8 },
+        { "group": "OT", "label": "Psalm 51–54", "book": "PSA", "start": 51, "end": 54 },
+        { "group": "OT", "label": "Jeremiah 1–6", "book": "JER", "start": 1, "end": 6 },
+        { "group": "NT", "label": "James 1–5", "book": "JAS", "start": 1, "end": 5 }
+      ]
+    },
+    {
+      "id": "2027-w22",
+      "number": 22,
+      "year": 2027,
+      "label": "May 31–June 6",
+      "startDate": "2027-05-31",
+      "endDate": "2027-06-06",
+      "sections": [
+        { "group": "OT", "label": "Joshua 9–16", "book": "JOS", "start": 9, "end": 16 },
+        { "group": "OT", "label": "Psalm 55–57", "book": "PSA", "start": 55, "end": 57 },
+        { "group": "OT", "label": "Jeremiah 7–13", "book": "JER", "start": 7, "end": 13 },
+        { "group": "NT", "label": "Colossians 1–4", "book": "COL", "start": 1, "end": 4 }
+      ]
+    },
+    {
+      "id": "2027-w23",
+      "number": 23,
+      "year": 2027,
+      "label": "June 7–13",
+      "startDate": "2027-06-07",
+      "endDate": "2027-06-13",
+      "sections": [
+        { "group": "OT", "label": "Joshua 17–24", "book": "JOS", "start": 17, "end": 24 },
+        { "group": "OT", "label": "Psalm 58–60", "book": "PSA", "start": 58, "end": 60 },
+        { "group": "OT", "label": "Jeremiah 14–20", "book": "JER", "start": 14, "end": 20 },
+        { "group": "NT", "label": "Ephesians 1–6", "book": "EPH", "start": 1, "end": 6 }
+      ]
+    },
+    {
+      "id": "2027-w24",
+      "number": 24,
+      "year": 2027,
+      "label": "June 14–20",
+      "startDate": "2027-06-14",
+      "endDate": "2027-06-20",
+      "sections": [
+        { "group": "OT", "label": "Judges 1–7", "book": "JDG", "start": 1, "end": 7 },
+        { "group": "OT", "label": "Psalm 61–63", "book": "PSA", "start": 61, "end": 63 },
+        { "group": "OT", "label": "Jeremiah 21–28", "book": "JER", "start": 21, "end": 28 },
+        { "group": "NT", "label": "2 Corinthians 1–7", "book": "2CO", "start": 1, "end": 7 }
+      ]
+    },
+    {
+      "id": "2027-w25",
+      "number": 25,
+      "year": 2027,
+      "label": "June 21–27",
+      "startDate": "2027-06-21",
+      "endDate": "2027-06-27",
+      "sections": [
+        { "group": "OT", "label": "Judges 8–14", "book": "JDG", "start": 8, "end": 14 },
+        { "group": "OT", "label": "Psalm 64–66", "book": "PSA", "start": 64, "end": 66 },
+        { "group": "OT", "label": "Jeremiah 29–36", "book": "JER", "start": 29, "end": 36 },
+        { "group": "NT", "label": "2 Corinthians 8–13", "book": "2CO", "start": 8, "end": 13 }
+      ]
+    },
+    {
+      "id": "2027-w26",
+      "number": 26,
+      "year": 2027,
+      "label": "June 28–July 4",
+      "startDate": "2027-06-28",
+      "endDate": "2027-07-04",
+      "sections": [
+        { "group": "OT", "label": "Judges 15–21", "book": "JDG", "start": 15, "end": 21 },
+        { "group": "OT", "label": "Psalm 67–69", "book": "PSA", "start": 67, "end": 69 },
+        { "group": "OT", "label": "Jeremiah 37–44", "book": "JER", "start": 37, "end": 44 },
+        { "group": "NT", "label": "Mark 1–4", "book": "MRK", "start": 1, "end": 4 }
+      ]
+    },
+    {
+      "id": "2027-w27",
+      "number": 27,
+      "year": 2027,
+      "label": "July 5–11",
+      "startDate": "2027-07-05",
+      "endDate": "2027-07-11",
+      "sections": [
+        { "group": "OT", "label": "Ruth 1–4", "book": "RUT", "start": 1, "end": 4 },
+        { "group": "OT", "label": "Psalm 70–75", "book": "PSA", "start": 70, "end": 75 },
+        { "group": "OT", "label": "Jeremiah 45–52", "book": "JER", "start": 45, "end": 52 },
+        { "group": "NT", "label": "Mark 5–8", "book": "MRK", "start": 5, "end": 8 }
+      ]
+    },
+    {
+      "id": "2027-w28",
+      "number": 28,
+      "year": 2027,
+      "label": "July 12–18",
+      "startDate": "2027-07-12",
+      "endDate": "2027-07-18",
+      "sections": [
+        { "group": "OT", "label": "1 Samuel 1–10", "book": "1SA", "start": 1, "end": 10 },
+        { "group": "OT", "label": "Psalm 76–78", "book": "PSA", "start": 76, "end": 78 },
+        { "group": "OT", "label": "Lamentations 1–5", "book": "LAM", "start": 1, "end": 5 },
+        { "group": "NT", "label": "Mark 9–12", "book": "MRK", "start": 9, "end": 12 }
+      ]
+    },
+    {
+      "id": "2027-w29",
+      "number": 29,
+      "year": 2027,
+      "label": "July 19–25",
+      "startDate": "2027-07-19",
+      "endDate": "2027-07-25",
+      "sections": [
+        { "group": "OT", "label": "1 Samuel 11–20", "book": "1SA", "start": 11, "end": 20 },
+        { "group": "OT", "label": "Psalm 79–80", "book": "PSA", "start": 79, "end": 80 },
+        { "group": "OT", "label": "Ezekiel 1–6", "book": "EZK", "start": 1, "end": 6 },
+        { "group": "NT", "label": "Mark 13–16", "book": "MRK", "start": 13, "end": 16 }
+      ]
+    },
+    {
+      "id": "2027-w30",
+      "number": 30,
+      "year": 2027,
+      "label": "July 26–Aug. 1",
+      "startDate": "2027-07-26",
+      "endDate": "2027-08-01",
+      "sections": [
+        { "group": "OT", "label": "1 Samuel 21–31", "book": "1SA", "start": 21, "end": 31 },
+        { "group": "OT", "label": "Psalm 81–83", "book": "PSA", "start": 81, "end": 83 },
+        { "group": "OT", "label": "Ezekiel 7–12", "book": "EZK", "start": 7, "end": 12 },
+        { "group": "NT", "label": "Romans 1–4", "book": "ROM", "start": 1, "end": 4 }
+      ]
+    },
+    {
+      "id": "2027-w31",
+      "number": 31,
+      "year": 2027,
+      "label": "Aug. 2–8",
+      "startDate": "2027-08-02",
+      "endDate": "2027-08-08",
+      "sections": [
+        { "group": "OT", "label": "2 Samuel 1–8", "book": "2SA", "start": 1, "end": 8 },
+        { "group": "OT", "label": "Psalm 84–88", "book": "PSA", "start": 84, "end": 88 },
+        { "group": "OT", "label": "Ezekiel 13–18", "book": "EZK", "start": 13, "end": 18 },
+        { "group": "NT", "label": "Romans 5–8", "book": "ROM", "start": 5, "end": 8 }
+      ]
+    },
+    {
+      "id": "2027-w32",
+      "number": 32,
+      "year": 2027,
+      "label": "Aug. 9–15",
+      "startDate": "2027-08-09",
+      "endDate": "2027-08-15",
+      "sections": [
+        { "group": "OT", "label": "2 Samuel 9–16", "book": "2SA", "start": 9, "end": 16 },
+        { "group": "OT", "label": "Psalm 89–93", "book": "PSA", "start": 89, "end": 93 },
+        { "group": "OT", "label": "Ezekiel 19–24", "book": "EZK", "start": 19, "end": 24 },
+        { "group": "NT", "label": "Romans 9–12", "book": "ROM", "start": 9, "end": 12 }
+      ]
+    },
+    {
+      "id": "2027-w33",
+      "number": 33,
+      "year": 2027,
+      "label": "Aug. 16–22",
+      "startDate": "2027-08-16",
+      "endDate": "2027-08-22",
+      "sections": [
+        { "group": "OT", "label": "2 Samuel 17–24", "book": "2SA", "start": 17, "end": 24 },
+        { "group": "OT", "label": "Psalm 94–98", "book": "PSA", "start": 94, "end": 98 },
+        { "group": "OT", "label": "Ezekiel 25–30", "book": "EZK", "start": 25, "end": 30 },
+        { "group": "NT", "label": "Romans 13–16", "book": "ROM", "start": 13, "end": 16 }
+      ]
+    },
+    {
+      "id": "2027-w34",
+      "number": 34,
+      "year": 2027,
+      "label": "Aug. 23–29",
+      "startDate": "2027-08-23",
+      "endDate": "2027-08-29",
+      "sections": [
+        { "group": "OT", "label": "1 Kings 1–11", "book": "1KI", "start": 1, "end": 11 },
+        { "group": "OT", "label": "Psalm 94–95", "book": "PSA", "start": 94, "end": 95 },
+        { "group": "OT", "label": "Ezekiel 31–36", "book": "EZK", "start": 31, "end": 36 },
+        { "group": "NT", "label": "Hebrews 1–4", "book": "HEB", "start": 1, "end": 4 }
+      ]
+    },
+    {
+      "id": "2027-w35",
+      "number": 35,
+      "year": 2027,
+      "label": "Aug. 30–Sept. 5",
+      "startDate": "2027-08-30",
+      "endDate": "2027-09-05",
+      "sections": [
+        { "group": "OT", "label": "1 Kings 12–22", "book": "1KI", "start": 12, "end": 22 },
+        { "group": "OT", "label": "Psalm 96–97", "book": "PSA", "start": 96, "end": 97 },
+        { "group": "OT", "label": "Ezekiel 37–42", "book": "EZK", "start": 37, "end": 42 },
+        { "group": "NT", "label": "Hebrews 5–10", "book": "HEB", "start": 5, "end": 10 }
+      ]
+    },
+    {
+      "id": "2027-w36",
+      "number": 36,
+      "year": 2027,
+      "label": "Sept. 6–12",
+      "startDate": "2027-09-06",
+      "endDate": "2027-09-12",
+      "sections": [
+        { "group": "OT", "label": "2 Kings 1–10", "book": "2KI", "start": 1, "end": 10 },
+        { "group": "OT", "label": "Psalm 98–99", "book": "PSA", "start": 98, "end": 99 },
+        { "group": "OT", "label": "Ezekiel 43–48", "book": "EZK", "start": 43, "end": 48 },
+        { "group": "NT", "label": "Hebrews 11–13", "book": "HEB", "start": 11, "end": 13 }
+      ]
+    },
+    {
+      "id": "2027-w37",
+      "number": 37,
+      "year": 2027,
+      "label": "Sept. 13–19",
+      "startDate": "2027-09-13",
+      "endDate": "2027-09-19",
+      "sections": [
+        { "group": "OT", "label": "2 Kings 11–20", "book": "2KI", "start": 11, "end": 20 },
+        { "group": "OT", "label": "Psalm 100–101", "book": "PSA", "start": 100, "end": 101 },
+        { "group": "OT", "label": "Daniel 1–6", "book": "DAN", "start": 1, "end": 6 },
+        { "group": "NT", "label": "Titus 1–3", "book": "TIT", "start": 1, "end": 3 }
+      ]
+    },
+    {
+      "id": "2027-w38",
+      "number": 38,
+      "year": 2027,
+      "label": "Sept. 20–26",
+      "startDate": "2027-09-20",
+      "endDate": "2027-09-26",
+      "sections": [
+        { "group": "OT", "label": "2 Kings 21–25", "book": "2KI", "start": 21, "end": 25 },
+        { "group": "OT", "label": "Psalm 102–108", "book": "PSA", "start": 102, "end": 108 },
+        { "group": "OT", "label": "Daniel 7–12", "book": "DAN", "start": 7, "end": 12 },
+        { "group": "NT", "label": "1 Thessalonians 1–5", "book": "1TH", "start": 1, "end": 5 }
+      ]
+    },
+    {
+      "id": "2027-w39",
+      "number": 39,
+      "year": 2027,
+      "label": "Sept. 27–Oct. 3",
+      "startDate": "2027-09-27",
+      "endDate": "2027-10-03",
+      "sections": [
+        { "group": "OT", "label": "1 Chronicles 1–9", "book": "1CH", "start": 1, "end": 9 },
+        { "group": "OT", "label": "Psalm 109–111", "book": "PSA", "start": 109, "end": 111 },
+        { "group": "OT", "label": "Hosea 1–7", "book": "HOS", "start": 1, "end": 7 },
+        { "group": "NT", "label": "2 Thessalonians 1–3", "book": "2TH", "start": 1, "end": 3 }
+      ]
+    },
+    {
+      "id": "2027-w40",
+      "number": 40,
+      "year": 2027,
+      "label": "Oct. 4–10",
+      "startDate": "2027-10-04",
+      "endDate": "2027-10-10",
+      "sections": [
+        { "group": "OT", "label": "1 Chronicles 10–18", "book": "1CH", "start": 10, "end": 18 },
+        { "group": "OT", "label": "Psalm 112–114", "book": "PSA", "start": 112, "end": 114 },
+        { "group": "OT", "label": "Hosea 8–14", "book": "HOS", "start": 8, "end": 14 },
+        { "group": "NT", "label": "2 John", "book": "2JN", "start": 1, "end": 1 },
+        { "group": "NT", "label": "3 John", "book": "3JN", "start": 1, "end": 1 }
+      ]
+    },
+    {
+      "id": "2027-w41",
+      "number": 41,
+      "year": 2027,
+      "label": "Oct. 11–17",
+      "startDate": "2027-10-11",
+      "endDate": "2027-10-17",
+      "sections": [
+        { "group": "OT", "label": "1 Chronicles 19–29", "book": "1CH", "start": 19, "end": 29 },
+        { "group": "OT", "label": "Psalm 115–118", "book": "PSA", "start": 115, "end": 118 },
+        { "group": "OT", "label": "Joel 1–3", "book": "JOL", "start": 1, "end": 3 },
+        { "group": "NT", "label": "1 Timothy 1–6", "book": "1TI", "start": 1, "end": 6 }
+      ]
+    },
+    {
+      "id": "2027-w42",
+      "number": 42,
+      "year": 2027,
+      "label": "Oct. 18–24",
+      "startDate": "2027-10-18",
+      "endDate": "2027-10-24",
+      "sections": [
+        { "group": "OT", "label": "2 Chronicles 1–9", "book": "2CH", "start": 1, "end": 9 },
+        { "group": "OT", "label": "Psalm 119", "book": "PSA", "start": 119, "end": 119 },
+        { "group": "OT", "label": "Amos 1–9", "book": "AMO", "start": 1, "end": 9 },
+        { "group": "NT", "label": "2 Timothy 1–4", "book": "2TI", "start": 1, "end": 4 }
+      ]
+    },
+    {
+      "id": "2027-w43",
+      "number": 43,
+      "year": 2027,
+      "label": "Oct. 25–31",
+      "startDate": "2027-10-25",
+      "endDate": "2027-10-31",
+      "sections": [
+        { "group": "OT", "label": "2 Chronicles 10–18", "book": "2CH", "start": 10, "end": 18 },
+        { "group": "OT", "label": "Psalm 120–127", "book": "PSA", "start": 120, "end": 127 },
+        { "group": "OT", "label": "Obadiah 1", "book": "OBA", "start": 1, "end": 1 },
+        { "group": "NT", "label": "Philippians 1–4", "book": "PHP", "start": 1, "end": 4 }
+      ]
+    },
+    {
+      "id": "2027-w44",
+      "number": 44,
+      "year": 2027,
+      "label": "Nov. 1–7",
+      "startDate": "2027-11-01",
+      "endDate": "2027-11-07",
+      "sections": [
+        { "group": "OT", "label": "2 Chronicles 19–27", "book": "2CH", "start": 19, "end": 27 },
+        { "group": "OT", "label": "Psalm 128–132", "book": "PSA", "start": 128, "end": 132 },
+        { "group": "OT", "label": "Jonah 1–4", "book": "JON", "start": 1, "end": 4 },
+        { "group": "NT", "label": "John 1–3", "book": "JHN", "start": 1, "end": 3 }
+      ]
+    },
+    {
+      "id": "2027-w45",
+      "number": 45,
+      "year": 2027,
+      "label": "Nov. 8–14",
+      "startDate": "2027-11-08",
+      "endDate": "2027-11-14",
+      "sections": [
+        { "group": "OT", "label": "2 Chronicles 28–36", "book": "2CH", "start": 28, "end": 36 },
+        { "group": "OT", "label": "Psalm 133–134", "book": "PSA", "start": 133, "end": 134 },
+        { "group": "OT", "label": "Micah 1–7", "book": "MIC", "start": 1, "end": 7 },
+        { "group": "NT", "label": "John 4–9", "book": "JHN", "start": 4, "end": 9 }
+      ]
+    },
+    {
+      "id": "2027-w46",
+      "number": 46,
+      "year": 2027,
+      "label": "Nov. 15–21",
+      "startDate": "2027-11-15",
+      "endDate": "2027-11-21",
+      "sections": [
+        { "group": "OT", "label": "Ezra 1–10", "book": "EZR", "start": 1, "end": 10 },
+        { "group": "OT", "label": "Psalm 135–140", "book": "PSA", "start": 135, "end": 140 },
+        { "group": "OT", "label": "Nahum 1–3", "book": "NAM", "start": 1, "end": 3 },
+        { "group": "NT", "label": "John 10–15", "book": "JHN", "start": 10, "end": 15 }
+      ]
+    },
+    {
+      "id": "2027-w47",
+      "number": 47,
+      "year": 2027,
+      "label": "Nov. 22–28",
+      "startDate": "2027-11-22",
+      "endDate": "2027-11-28",
+      "sections": [
+        { "group": "OT", "label": "Nehemiah 1–6", "book": "NEH", "start": 1, "end": 6 },
+        { "group": "OT", "label": "Psalm 141–150", "book": "PSA", "start": 141, "end": 150 },
+        { "group": "OT", "label": "Habakkuk 1–3", "book": "HAB", "start": 1, "end": 3 },
+        { "group": "NT", "label": "John 16–21", "book": "JHN", "start": 16, "end": 21 }
+      ]
+    },
+    {
+      "id": "2027-w48",
+      "number": 48,
+      "year": 2027,
+      "label": "Nov. 29–Dec. 5",
+      "startDate": "2027-11-29",
+      "endDate": "2027-12-05",
+      "sections": [
+        { "group": "OT", "label": "Nehemiah 7–13", "book": "NEH", "start": 7, "end": 13 },
+        { "group": "OT", "label": "Proverbs 1–10", "book": "PRO", "start": 1, "end": 10 },
+        { "group": "OT", "label": "Zephaniah 1–3", "book": "ZEP", "start": 1, "end": 3 },
+        { "group": "NT", "label": "Revelation 1–3", "book": "REV", "start": 1, "end": 3 }
+      ]
+    },
+    {
+      "id": "2027-w49",
+      "number": 49,
+      "year": 2027,
+      "label": "Dec. 6–12",
+      "startDate": "2027-12-06",
+      "endDate": "2027-12-12",
+      "sections": [
+        { "group": "OT", "label": "Esther 1–10", "book": "EST", "start": 1, "end": 10 },
+        { "group": "OT", "label": "Proverbs 11–20", "book": "PRO", "start": 11, "end": 20 },
+        { "group": "OT", "label": "Haggai 1–2", "book": "HAG", "start": 1, "end": 2 },
+        { "group": "NT", "label": "Revelation 4–11", "book": "REV", "start": 4, "end": 11 }
+      ]
+    },
+    {
+      "id": "2027-w50",
+      "number": 50,
+      "year": 2027,
+      "label": "Dec. 13–19",
+      "startDate": "2027-12-13",
+      "endDate": "2027-12-19",
+      "sections": [
+        { "group": "OT", "label": "Proverbs 21–31", "book": "PRO", "start": 21, "end": 31 },
+        { "group": "OT", "label": "Ecclesiastes 1–6", "book": "ECC", "start": 1, "end": 6 },
+        { "group": "OT", "label": "Zechariah 1–2", "book": "ZEC", "start": 1, "end": 2 },
+        { "group": "NT", "label": "Revelation 12–14", "book": "REV", "start": 12, "end": 14 }
+      ]
+    },
+    {
+      "id": "2027-w51",
+      "number": 51,
+      "year": 2027,
+      "label": "Dec. 20–26",
+      "startDate": "2027-12-20",
+      "endDate": "2027-12-26",
+      "sections": [
+        { "group": "OT", "label": "Ecclesiastes 7–12", "book": "ECC", "start": 7, "end": 12 },
+        { "group": "OT", "label": "Song of Solomon 1–8", "book": "SNG", "start": 1, "end": 8 },
+        { "group": "OT", "label": "Zechariah 3–5", "book": "ZEC", "start": 3, "end": 5 },
+        { "group": "NT", "label": "Revelation 15–17", "book": "REV", "start": 15, "end": 17 }
+      ]
+    },
+    {
+      "id": "2027-w52",
+      "number": 52,
+      "year": 2027,
+      "label": "Dec. 27–31",
+      "startDate": "2027-12-27",
+      "endDate": "2027-12-31",
+      "sections": [
+        { "group": "OT", "label": "Zechariah 6–14", "book": "ZEC", "start": 6, "end": 14 },
+        { "group": "OT", "label": "Malachi 1–4", "book": "MAL", "start": 1, "end": 4 },
+        { "group": "NT", "label": "Revelation 18–22", "book": "REV", "start": 18, "end": 22 }
+      ]
+    }
+  ]
+}

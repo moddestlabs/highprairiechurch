@@ -27,6 +27,7 @@ const buildSeason = getActiveSeason();
   <link rel="icon" type="image/png" href={`${base}/images/cropped-hpc-32x32.png`} sizes="32x32" />
   <link rel="icon" type="image/png" href={`${base}/images/cropped-hpc-192x192.png`} sizes="192x192" />
   <link rel="apple-touch-icon" href={`${base}/images/cropped-hpc-180x180.png`} />
+  <slot name="head" />
 
   <!-- Google Fonts matching the original site -->
   <link rel="preconnect" href="https://fonts.googleapis.com">

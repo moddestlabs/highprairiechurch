@@ -1,0 +1,26 @@
+{
+  "id": "/reading-plan/",
+  "name": "High Prairie Church Bible Reading",
+  "short_name": "HPC Bible",
+  "description": "Follow along with High Prairie Church's 1-Year Full Bible and 3-Year New Testament reading plans.",
+  "start_url": "/reading-plan/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f0f0f1",
+  "theme_color": "#18206f",
+  "icons": [
+    {
+      "src": "/images/cropped-hpc-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/cropped-hpc-270x270.png",
+      "sizes": "270x270",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
